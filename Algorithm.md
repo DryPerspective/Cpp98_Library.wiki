@@ -1,4 +1,3 @@
-# Algorithm
 
 Standard library algorithms added to the \<algorithm\> header since C++11. These do not include algorithms which require move semantics to function, and replace move semantics with copies where appropriate. Details of any function can be found on the [cppreference \<algorithm\> page](https://en.cppreference.com/w/cpp/header/algorithm)
 
