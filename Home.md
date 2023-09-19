@@ -46,3 +46,12 @@ The headers included in this library are:
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
 
+## FAQ
+* **Why do you not have X from Y header?** 
+When adding a new feature or header I strive to include every part of that header in modern code which I reasonably can. Many library features in modern C++ rely on modern core language features or compiler magic, and so these are not included in the repo. There are also many features in the modern C++ standard library which are perfectly possible to implement in C++98, and these are what I include.
+
+* **Why do some names match their standard library counterpart (e.g. array) and others don't (e.g. scoped_ptr)?**
+  The distinction there is simple - constructs which match the contract of the standard library object (within the confines of C++98) share the name. Constructs which are lacking meaningful parts of their standard library counterpart do not. For example - `scoped_ptr` does not have any move semantics associated with it. It can't, we're in C++98. But move semantics are a large part of what makes `std::unique_ptr` what it is; and a moveable unique-ownership pointer is meaningfully different from a scope-local, unmoveable `scoped_ptr`. On the other hand, `array` matches the interface and requirements of `std::array` more exactly; and while it too is missing move semantics, they are a significantly less important part of what makes `std::array` what it is, so the name is the same.
+
+* **What about range_functions and similar "collection" headers?**
+The C++ standard library often mandates that some functions be included in several different headers. Take the range functions for example - as of C++23, `std::begin` is specified to appear in 14 different standard library headers, and none of them exclusively hold those functions. It seemed better to give such headers their own names rather than to use a name of a header which is irrelevant to the contents of the file, or a name which promises more features than I was ultimately able to include.
