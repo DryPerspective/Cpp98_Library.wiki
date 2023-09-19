@@ -2,7 +2,7 @@ A recreation of the `\<ratio\>` header, which allows compile-time rational arith
 
 Note that while the arithmetic metafunctions (`ratio_add`, `ratio_subtract`, etc) are provided through templated `using` aliases in C++11, this is not possible in C++98. Here they are represented as structs whose members match the interface of the standard approach.
 
-Note that this header includes `cpp98/static_assert.h`
+Note that this header includes [`static_assert.h`]([[static_assert]])
 
 ## Types and Metafunctions
 
