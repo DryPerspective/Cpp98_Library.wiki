@@ -1,4 +1,4 @@
-* [Home]([[home]])
+* [Home](https://github.com/DryPerspective/Cpp98_Library/wiki)
 * Contents
     * [Algorithm]([[algorithm]])
     * [Array]([[array]])
