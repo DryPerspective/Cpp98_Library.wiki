@@ -25,6 +25,8 @@ std::optional<Data_Type> get_data(){
 
 Note I make no promise of ABI compatibility between my tools here and their standard equivalents.
 
+This is a header-only library. All the code you need is included in the `cpp98` subdirectory of the `include` directory. The `bits` subdirectory is for files which are used in the internal workings of the library. They are not intended to be a part of the public interface, and I do not recommend using them in your projects.
+
 ## Contents
 
 The headers included in this library are:
@@ -37,7 +39,7 @@ The headers included in this library are:
 * **[ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)** - A recreation of the standard `<ratio>` header, for compile time rational arithmetic.
 * **rc_base** - A general-purpose base class for creating reference counted, COW classes. Intended for use in rc_ptr as well as other classes which seek to add ref-counting, COW behaviour.
 * **rc_ptr** - A reference-counted copy-on-write smart pointer. 
-* **scoped_ptr** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
+* **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **static_assert** - A basic but effective replacement for the `static_assert` keyword. 
 * **type_traits** - A recreation of many of the standard type traits from the standard type_traits header. 
 * **utility** - A recreation of the modern features in the `<utility>` header. 
