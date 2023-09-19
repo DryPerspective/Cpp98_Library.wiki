@@ -1,4 +1,4 @@
-A recreation of the `\<ratio\>` header, which allows compile-time rational arithmetic and comes with ratio prefixes for SI ratios. Ratio objects with different numerators and denominators are equal if the fraction they represent is equal, e.g. `dp::ratio<1,2>` is considered equal to `dp::ratio<3,6>`. Ratio calculations are performed at compile time and without overflow.
+A recreation of the `<ratio>` header, which allows compile-time rational arithmetic and comes with ratio prefixes for SI ratios. Ratio objects with different numerators and denominators are equal if the fraction they represent is equal, e.g. `dp::ratio<1,2>` is considered equal to `dp::ratio<3,6>`. Ratio calculations are performed at compile time and without overflow.
 
 Note that while the arithmetic metafunctions (`ratio_add`, `ratio_subtract`, etc) are provided through templated `using` aliases in C++11, this is not possible in C++98. Here they are represented as structs whose members match the interface of the standard approach.
 
