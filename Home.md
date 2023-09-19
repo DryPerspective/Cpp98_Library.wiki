@@ -28,7 +28,7 @@ Note I make no promise of ABI compatibility between my tools here and their stan
 ## Contents
 
 The headers included in this library are:
-* **algorithm** - Standard library algorithms added in C++11 and onwards, which would normally live in the `<algorithm>` header.
+* **[algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)** - Standard library algorithms added in C++11 and onwards, which would normally live in the `<algorithm>` header.
 * **array** - An analogue of `std::array`, sharing the same functionality and interface. 
 * **expected** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
 * **numeric** - A light implementation of *some* of the functions added to the `<numeric>` header from C++11 and up. Does not include algorithms added for parallelisation purposes as C++98 has no standard concurrency primitives.
