@@ -30,12 +30,16 @@ struct PrintAndDelete{
     }
 };
 
+int someCStyleInterface(int* in);
+
 int func(){
     dp::scoped_ptr<int, PrintAndDelete> ptr(new int);
 
     if(foo){
         throw Exception("I don't like foo");  //"DELETING POINTER"
     }
+
+    someCStyleInterface(ptr.get()); //Very easy to call things expecting a raw pointer
 
     return 0; //"DELETING POINTER"
 }
