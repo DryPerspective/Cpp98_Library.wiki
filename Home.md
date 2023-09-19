@@ -30,7 +30,7 @@ Note I make no promise of ABI compatibility between my tools here and their stan
 The headers included in this library are:
 * **[algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)** - Standard library algorithms added in C++11 and onwards, which would normally live in the `<algorithm>` header.
 * **[array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)** - An analogue of `std::array`, sharing the same functionality and interface. 
-* **expected** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
+* **[expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
 * **numeric** - A light implementation of *some* of the functions added to the `<numeric>` header from C++11 and up. Does not include algorithms added for parallelisation purposes as C++98 has no standard concurrency primitives.
 * **optional** - An analogue of `std::optional`.
 * **range_functions** - Contains analogues of the C++11-C++17 "range access" functions : `std::begin()`; `std::end()`; c-, r-, and cr- versions of the same; `std::size()`, `std::ssize()`, `std::empty()`, and `std::data()`. This also adds some generic iterator types to complement use of `dp::begin()` etc in a generic way; which can be safely replaced by `auto` on a future standard.
