@@ -49,7 +49,7 @@ The headers included in this library are:
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
 
-There is also a page on [Borland string handling]().
+There is also a page on [Borland string handling](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-String-Handling).
 
 ## Notes on the interface
 
