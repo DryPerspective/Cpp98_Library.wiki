@@ -41,17 +41,20 @@ The headers included in this library are:
 * **rc_ptr** - A reference-counted copy-on-write smart pointer. 
 * **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **[static_assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)** - A basic but effective replacement for the `static_assert` keyword. 
-* **[type_traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)** - A recreation of many of the standard type traits from the standard type_traits header. 
+* **[type_traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)** - A recreation of many of the standard type traits from the `<type_traits>` header. 
 * **[utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)** - A recreation of the modern features in the `<utility>` header. 
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
 
+## Notes on interface
+
+* **Naming Convention** - I choose the names of the headers, functions, and types here carefully. Those which meet the same contract as their standard library counterpart (minus things which are impossible to implement in C++98) share the name. So if you `#include "cpp98/utility.h"` in C++98 you can be confident that you will have the same functionality as if you had included `<utility>` in modern C++. Whereas, types where this is not the case have different names. Consider `std::unique_ptr` and `scoped_ptr`. The fact that `std::unique_ptr` is moveable is an important part of its contract, and what makes it what it is. `scoped_ptr` is not moveable. It can't be, we're in C++98. So, it takes a different name, as a reminder to the user that they may need to take extra care should they find themselves in C++11 and wanting to swap out pointers.
+
+* **Swapping** - Where appropriate, all types here support a `swap()` function. This is usually provided as both a member function for type, and a free function in `namespace dp`. ADL and the "two step swap" should be sufficient (as was convention in C++98). The decision was made not to specialise `std::swap` for many of these types for one simple reason - these types are all templates. While it is perfectly legal in C++98 to specialise `std::swap` for concrete types, specialising it for templates constitutes partial specialisation of a function, which should be illegal per your compiler anyway; but even if not constitutes adding a new name to `namespace std`. As such, the pedantically and [technically correct](https://i.kym-cdn.com/photos/images/newsfeed/000/909/991/48c.jpg) approach is to simply not do it.
+
 ## FAQ
 * **Why do you not have X from Y header?** 
 When adding a new feature or header I strive to include every part of that header in modern code which I reasonably can. Many library features in modern C++ rely on modern core language features or compiler magic, and so these are not included in the repo. There are also many features in the modern C++ standard library which are perfectly possible to implement in C++98, and these are what I include.
-
-* **Why do some names match their standard library counterpart (e.g. array) and others don't (e.g. scoped_ptr)?**
-  The distinction there is simple - constructs which match the contract of the standard library object (within the confines of C++98) share the name. Constructs which are lacking meaningful parts of their standard library counterpart do not. For example - `scoped_ptr` does not have any move semantics associated with it. It can't, we're in C++98. But move semantics are a large part of what makes `std::unique_ptr` what it is; and a moveable unique-ownership pointer is meaningfully different from a scope-local, unmoveable `scoped_ptr`. On the other hand, `array` matches the interface and requirements of `std::array` more exactly; and while it too is missing move semantics, they are a significantly less important part of what makes `std::array` what it is, so the name is the same.
 
 * **What about range_functions and similar "collection" headers?**
 The C++ standard library often mandates that some functions be included in several different headers. Take the range functions for example - as of C++23, `std::begin` is specified to appear in 14 different standard library headers, and none of them exclusively hold those functions. It seemed better to give such headers their own names rather than to use a name of a header which is irrelevant to the contents of the file, or a name which promises more features than I was ultimately able to include.
