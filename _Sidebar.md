@@ -10,5 +10,5 @@
     * [RC Ptr]([[Rc_ptr]])
     * [Scoped Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)
     * [Static Assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)
-    * [Type Traits]([[Type_traits]])
+    * [Type Traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)
     * [Utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)
