@@ -2,6 +2,8 @@ As an extra feature, the library contains a header `borland/borland_strings.h` f
 
 The two view classes have identical interfaces to the string_view class template found in `cpp98/string_view.h`, with the exception that in addition to being constructible from anything their corresponding `string_view` type is constructible from, they can also be constructed from `AnsiString` and `UnicodeString` respectively. Note that while Embarcadero are happy to bend the rules on character encoding and create a `UnicodeString` from a plain old `char` literal, strict typing in standard C++ means that I am unable to do the same, so only widestring literals (`L"foo"`) can be used when constructing a `UnicodeString_view`.
 
+It is worth noting that the rest of the C++Builder ecosystem may not be equipped to handle views without converting them back to their string types first, so take care when using these to ensure that the use does not lead to more allocation than it avoids.
+
 This header will cause a preprocessor error if included while `__BORLANDC__` is not defined, and should be the only platform-specific code in this project, with the exception of some switches in [`cpp98/type_traits.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits) to selectively disable certain traits which the Borland compiler cannot process.
 
 ## Contents
