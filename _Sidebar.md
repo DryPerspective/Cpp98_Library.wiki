@@ -10,6 +10,7 @@
     * [RC Ptr]([[Rc_ptr]])
     * [Scoped Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)
     * [Static Assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)
+    * [String View](https://github.com/DryPerspective/Cpp98_Library/wiki/String-View)
     * [Type Traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)
     * [Utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)
 * [Notes on the interface](https://github.com/DryPerspective/Cpp98_Library/wiki#notes-on-the-interface)
