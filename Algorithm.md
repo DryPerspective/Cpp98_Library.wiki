@@ -20,3 +20,27 @@ The functions included are:
 | [minmax_element](https://en.cppreference.com/w/cpp/algorithm/minmax_element)               | Returns the smallest and largest values in a range                                                                              |
 | [clamp](https://en.cppreference.com/w/cpp/algorithm/clamp)                        | Clamps a value between two elements                                                                                             |  |
 
+## Sample code
+
+```cpp
+#include <iterator>
+#include <vector>
+#include "cpp98/algorithm.h"
+
+struct is_even{
+    template<typename T>
+    bool operator()(T in){
+        return in % 2 == 0;
+    }
+};
+
+int main(){
+   std::vector<int> vec = fill_vector_with_data();
+   if(!dp::is_sorted(vec.begin(), vec.end())) std::sort(vec.begin(), vec.end());
+
+   std::vector<int> evens;
+   std::vector<int> odds;
+   //Copy evens and odds into separate vectors
+   dp::partition_copy(vec.begin(), vec.end(), std::back_inserter(evens.begin()), std::back_inserter(odds.begin()), is_even());
+}
+```
