@@ -41,7 +41,7 @@ The headers included in this library are:
 * **rc_ptr** - A reference-counted copy-on-write smart pointer. 
 * **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **[static_assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)** - A basic but effective replacement for the `static_assert` keyword. 
-* **type_traits** - A recreation of many of the standard type traits from the standard type_traits header. 
+* **[type_traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)** - A recreation of many of the standard type traits from the standard type_traits header. 
 * **[utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)** - A recreation of the modern features in the `<utility>` header. 
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
