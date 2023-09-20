@@ -27,6 +27,8 @@ Note I make no promise of ABI compatibility between my tools here and their stan
 
 This is a header-only library. All the code you need is included in the `cpp98` subdirectory of the `include` directory. The `bits` subdirectory is for files which are used in the internal workings of the library. They are not intended to be a part of the public interface, and I do not recommend using them in your projects.
 
+Separate from the main part of this project is a header which contains string_view style constructs for Embarcadero `AnsiString` and `UnicodeString` types; as well as overloads of `dp::data` for these. As this is non-standard C++, it is found in the `borland` subdirectory, in `borland/borland_view.h`. It will be disabled if you are not using a Borland compiler and can be safely ignored in that case.
+
 ## Contents
 
 The headers included in this library are:
@@ -46,6 +48,8 @@ The headers included in this library are:
 * **[utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)** - A recreation of the modern features in the `<utility>` header. 
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
+
+There is also a page on [Borland string handling]().
 
 ## Notes on the interface
 
