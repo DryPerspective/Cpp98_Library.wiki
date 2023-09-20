@@ -13,5 +13,6 @@
     * [String View](https://github.com/DryPerspective/Cpp98_Library/wiki/String-View)
     * [Type Traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)
     * [Utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)
+* [Borland String Handling](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-String-Handling)
 * [Notes on the interface](https://github.com/DryPerspective/Cpp98_Library/wiki#notes-on-the-interface)
 * [FAQ](https://github.com/DryPerspective/Cpp98_Library/wiki#faq)
