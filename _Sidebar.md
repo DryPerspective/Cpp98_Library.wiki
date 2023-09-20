@@ -1,5 +1,5 @@
 * [Home](https://github.com/DryPerspective/Cpp98_Library/wiki)
-* Contents
+* [Contents](https://github.com/DryPerspective/Cpp98_Library/wiki#Contents)
     * [Algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)
     * [Array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)
     * [Expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)
