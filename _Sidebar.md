@@ -12,3 +12,5 @@
     * [Static Assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)
     * [Type Traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)
     * [Utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)
+* [Notes on the interface](https://github.com/DryPerspective/Cpp98_Library/wiki#notes-on-interface)
+* [FAQ](https://github.com/DryPerspective/Cpp98_Library/wiki#faq)
