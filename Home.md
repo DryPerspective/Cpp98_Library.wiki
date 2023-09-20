@@ -46,7 +46,7 @@ The headers included in this library are:
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
 
-## Notes on interface
+## Notes on the interface
 
 * **Naming Convention** - I choose the names of the headers, functions, and types here carefully. Those which meet the same contract as their standard library counterpart (minus things which are impossible to implement in C++98) share the name. So if you `#include "cpp98/utility.h"` in C++98 you can be confident that you will have the same functionality as if you had included `<utility>` in modern C++. Whereas, types where this is not the case have different names. Consider `std::unique_ptr` and `scoped_ptr`. The fact that `std::unique_ptr` is moveable is an important part of its contract, and what makes it what it is. `scoped_ptr` is not moveable. It can't be, we're in C++98. So, it takes a different name, as a reminder to the user that they may need to take extra care should they find themselves in C++11 and wanting to swap out pointers.
 
