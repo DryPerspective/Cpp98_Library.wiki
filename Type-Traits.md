@@ -1,5 +1,7 @@
 A recreation of the `<type_traits>` header in C++98. While most type traits can be implemented on the language level, there are a few features which require modern language features or compiler intrinsics. Notably `is_class` requires a check against `is_union` (a compiler intrinsic) so it and the traits which require it to work are not implemented here. Similarly, the `_t` and `_v` require `using` aliases and template variables respectively so could not be implemented.
 
+In the code, you may notice some preprocessor switches such as `#if !defined(__BORLANDC__) || __BORLANDC__ >= 0x0740`. This is because Borland's C++98 compiler has trouble with these (perfectly valid) traits. If you are not using a Borland compiler, or are using a modern C++ version of one, these will not activate and are nothing to worry about. If you are using a compiler which disables these, the only traits whose functionality is damaged by this are `make_signed` and `make_unsigned` for `wchar_t`, which will fall back onto the default definition rather than following the standard-specified promotion rules for `wchar_t`. 
+
 # Traits
 
 |                                                                                                   |                                                                                               |
