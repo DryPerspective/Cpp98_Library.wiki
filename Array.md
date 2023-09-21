@@ -1,4 +1,4 @@
-A C++98 version of `std::array`, from the `<array>` header. It follows the same template pattern, typedefs, and interface as its standard counterpart.
+A C++98 version of `std::array`, from the `<array>` header. It follows the same template pattern, typedefs, and interface as its standard counterpart, allowing for easy stack arrays which do not decay, are passed around by reference easily, and which have a suite of helpful member functions.
 
 ## Functions
 
@@ -19,6 +19,13 @@ A C++98 version of `std::array`, from the `<array>` header. It follows the same 
 | [fill](https://en.cppreference.com/w/cpp/container/array/fill)                                                                                   | Fills the array with the specified value              |
 | [swap](https://en.cppreference.com/w/cpp/container/array/swap)                                                                                   | Swaps the contents of two arrays                      |
 | [operator==<br>operator!=<br>operator<<br>operator<=<br>operator><br>operator>=](https://en.cppreference.com/w/cpp/container/array/operator_cmp) | Lexicographically compares the contents of two arrays |
+| [begin(dp::array)<br>cbegin(dp::array)](https://en.cppreference.com/w/cpp/header/iterator)   | Overloads of `dp::begin` for `dp::array` types  |
+| [end(dp::array)<br>cend(dp::array)](https://en.cppreference.com/w/cpp/iterator/end)          | Overloads of `dp::end` for `dp::array` types    |
+| [rbegin(dp::array)<br>crbegin(dp::array)](https://en.cppreference.com/w/cpp/iterator/rbegin) | Overloads of `dp::rbegin` for `dp::array` types |
+| [rend(dp::array)<br>crend(dp::array)](https://en.cppreference.com/w/cpp/iterator/rend)       | Overloads of `dp::rend` for `dp::array` types   |
+| [data(dp::array)](https://en.cppreference.com/w/cpp/iterator/data)                           | Overloads of `dp::data` for `dp::array` types   |
+
+`dp::array` will work correctly with the general form of the range functions not listed here.
 
 ## Sample Code
 
