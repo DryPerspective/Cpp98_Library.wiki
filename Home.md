@@ -44,7 +44,7 @@ The headers included in this library are:
 * **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **[static_assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)** - A basic but effective replacement for the `static_assert` keyword.
 * **[string_view](https://github.com/DryPerspective/Cpp98_Library/wiki/String-View)** - A recreation of C++17's `std::string_view` template. 
-* **[type_index](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-index)** - A recreation of the `<type_index>` header for comparison of `std::type_info` objects.
+* **[typeindex](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-index)** - A recreation of the `<type_index>` header for comparison of `std::type_info` objects.
 * **[type_traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)** - A recreation of many of the standard type traits from the `<type_traits>` header. 
 * **[utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)** - A recreation of the modern features in the `<utility>` header. 
 
