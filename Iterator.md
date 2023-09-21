@@ -1,13 +1,18 @@
-Analogues of the C++17 "range functions", these allow for the generalisation of iterating through a container to apply to standard library containers and C-arrays, with the option of any custom container adding their own overloads. As in standard C++ these are specified to appear in multiple headers, with no single header having clear responsibility for them, they get their own dedicated header in my library.
+Most of the changes to `<iterator>` since C++98 were explicitly to support new language features, such as move semantics, concepts, and C++20 ranges. As such, this is a relatively minor header only containing what is meaningful in C++98 and what can be reasonably implemented within the limits of the C++98 template rules.
 
-This header also includes some helper typedefs to get a good handle on the actual iterator types in a generic way - work which would ordinarily be done by `auto` on C++11 and up.
+This header also includes some helper typedefs to get a good handle on the actual iterator types in a generic way - work which would ordinarily be done by `auto` on C++11 and up. These allow handles on iterator types for both iterable containers as well as C-arrays to be created in generic code.
 
 Note that these functions to extend support for const, reverse, and const-reverse iterators even if many C++98 tools did not.
 
-## Functions
+## Contents
 
 |                                                                        |                                                                            |
 |------------------------------------------------------------------------|----------------------------------------------------------------------------|
+| [counted_iterator](https://en.cppreference.com/w/cpp/iterator/counted_iterator)           | An iterator which maintains an internal count to the end of its specified range |
+| [iter_swap](https://en.cppreference.com/w/cpp/iterator/ranges/iter_swap)                  | Swaps the values pointed to by two dereferenceable iterators                    |
+| [make_reverse_iterator](https://en.cppreference.com/w/cpp/iterator/make_reverse_iterator) | Makes a reverse iterator from its parameter                                     |
+| [next](https://en.cppreference.com/w/cpp/iterator/next)                                   | Increment an iterator                                                           |
+| [prev](https://en.cppreference.com/w/cpp/iterator/prev)                                   | Decrement an iterator                                                           |
 | [begin<br>cbegin](https://en.cppreference.com/w/cpp/iterator/begin)    | Returns an iterator to the beginning of the provided range                 |
 | [end<br>cend](https://en.cppreference.com/w/cpp/iterator/end)          | Returns an iterator to the end of the provided range                       |
 | [rbegin<br>crbegin](https://en.cppreference.com/w/cpp/iterator/rbegin) | Returns a reverse iterator to the beginning of the provided range          |
@@ -16,6 +21,10 @@ Note that these functions to extend support for const, reverse, and const-revers
 | [ssize](https://en.cppreference.com/w/cpp/iterator/size)               | Returns the size of the provided range, using signed type `std::ptrdiff_t` |
 | [empty](https://en.cppreference.com/w/cpp/iterator/empty)              | Returns whether the provided range is empty                                |
 | [data](https://en.cppreference.com/w/cpp/iterator/data)                | Returns the underlying array for the provided range                        |
+| iterator_type               | Metafunction to get a iterator for a given type               |
+| const_iterator_type         | Metafunction to get a const_iterator for a given type         |
+| reverse_iterator_type       | Metafunction to get a reverse_iterator for a given type       |
+| const_reverse_iterator_type | Metafunction to get a const_reverse_iterator for a given type |
 
 ## Sample Code
 
@@ -24,7 +33,7 @@ Note that these functions to extend support for const, reverse, and const-revers
 #include <vector>
 #include <string>
 #include "cpp98/array.h"
-#include "cpp98/range_functions.h"
+#include "cpp98/iterator.h"
 
 template<typename T>
 void PrintRangeData(const T& range){
