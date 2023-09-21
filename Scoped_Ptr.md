@@ -1,7 +1,8 @@
 `Scoped_Ptr` is a C++98 analogue of `std::unique_ptr`. It it entirely scope-local - it cannot be copied. It also cannot be moved as C++98 has no move semantics. It will successfully clean up the resource it manages upon destruction, however that may be. It can be given a deleter to clean up the resource in a particular way. Both single-value and array versions included.
 The interface should match `std::unique_ptr` almost exactly, just without move semantics.
 
-Note that for a stateless, non-function deleter, `sizeof(scoped_ptr<T>) == sizeof(T*)` will hold only if your compiler uses the empty base optimization. This was a common optimization in C++98, but was only made mandatory for these types in C++11. Without EBO, a `scoped_ptr` will be two bytes larger than its raw pointer counterpart.
+Note that for a stateless, non-function deleter, `sizeof(scoped_ptr<T>) == sizeof(T*)` will hold only if your compiler uses the empty base optimization. This was a common optimization in C++98, but was only made mandatory for these types in C++11. Without EBO, a `scoped_ptr` will be slightly larger than its raw pointer counterpart.
+
 
 ## Functions
 |                                                                                                                                                    |                                                                              |
