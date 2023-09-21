@@ -1,4 +1,4 @@
-A recreation of `<type_index>` - copyable type which contains the information provided by `std::type_info`. A `dp::type_index` can be copied, and can be compared according to the implementation-defined type_info comparison order.
+A recreation of `<typeindex>` - copyable type which contains the information provided by `std::type_info`. A `dp::type_index` can be copied, and can be compared according to the implementation-defined type_info comparison order.
 
 No hashing support is provided, as `std::hash` did not exist until C++11, and I have not implemented hashing anywhere.
 
