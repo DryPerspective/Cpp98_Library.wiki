@@ -3,6 +3,8 @@ The interface should match `std::unique_ptr` almost exactly, just without move s
 
 Note that for a stateless, non-function deleter, `sizeof(scoped_ptr<T>) == sizeof(T*)` will hold only if your compiler uses the empty base optimization. This was a common optimization in C++98, but was only made mandatory for these types in C++11. Without EBO, a `scoped_ptr` will be slightly larger than its raw pointer counterpart.
 
+This header provides a class `lite_ptr`. This is similar to a `scoped_ptr` but has no custom deleter support. It is intended for use on compilers where EBO is not present, where the size of a smart pointer must equal the size of its corresponding raw pointer. Its interface is identical to that of `scoped_ptr`, except that functionality pertaining to the deleter is absent.
+
 
 ## Functions
 |                                                                                                                                                    |                                                                              |
