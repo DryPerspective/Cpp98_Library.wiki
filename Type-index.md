@@ -14,7 +14,7 @@ No hashing support is provided, as `std::hash` did not exist until C++11, and I 
 #include <set>
 
 #include "cpp98/iterator.h"
-#include "cpp98/type_index.h"
+#include "cpp98/typeindex.h"
 
 int main(){
 
