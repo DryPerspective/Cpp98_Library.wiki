@@ -2,6 +2,7 @@
 * [Contents](https://github.com/DryPerspective/Cpp98_Library/wiki#Contents)
     * [Algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)
     * [Array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)
+    * [Bit](https://github.com/DryPerspective/Cpp98_Library/wiki/Bit)
     * [Expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)
     * [Iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)
     * [Numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)
