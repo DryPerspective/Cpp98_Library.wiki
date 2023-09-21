@@ -1,4 +1,4 @@
-A C++98 version of C++23's `std::expected`. An `expected<T,E>` either contains an expected value of type `T` or an error value of type `E`. An expected value can be created as normal, and an unexpected value can be marked as so through the helper type `dp::unexpected<E>`. Note that due to the lack of CTAD in C++98, the type of unexpected must be explicitly stated, e.g. `dp::unexpected<error_t>(myError)` rather than simply `dp::unexpected(myError)`. This is unfortunate, but alternatives such as a function to do the deduction would mean one extra copy for every `unexepected` made.
+A C++98 version of C++23's `std::expected`. An `expected<T,E>` either contains an expected value of type `T` or an error value of type `E`. An expected value can be created as normal, and an unexpected value can be marked as so through the helper type `dp::unexpected<E>`. Note that due to the lack of CTAD in C++98, the type of unexpected must be explicitly stated, e.g. `dp::unexpected<error_t>(myError)` rather than simply `dp::unexpected(myError)`. This is unfortunate, but largely unavoidable.
 
 The interface of `dp::expected` is as follows
 
