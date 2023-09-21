@@ -34,6 +34,7 @@ Separate from the main part of this project is a header which contains string_vi
 The headers included in this library are:
 * **[algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)** - Standard library algorithms added in C++11 and onwards, which would normally live in the `<algorithm>` header.
 * **[array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)** - An analogue of `std::array`, sharing the same functionality and interface. 
+* **[bit](https://github.com/DryPerspective/Cpp98_Library/wiki/Bit) - A recreation of the bitwise functions in `<bit>`.
 * **[expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
 * **[iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)** - Contains the contents of the `<iterator>` header which can be reimplemented in C++98, plus some helper types to replace what would typically be covered by `auto`.
 * **[numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)** - A light implementation of *some* of the functions added to the `<numeric>` header from C++11 and up. Does not include algorithms added for parallelisation purposes as C++98 has no standard concurrency primitives.
