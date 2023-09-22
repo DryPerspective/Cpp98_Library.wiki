@@ -4,6 +4,8 @@ Like the standard `std::shared_ptr`, a `dp::shared_ptr` is a reference-counted s
 
 The header also includes `dp::weak_ptr` - a smart pointer which points to a resource managed by a shared_ptr but which does not own that resource. Good for breaking dependency cycles.
 
+`dp::shared_ptr` includes a constructor for `dp::auto_ptr`. If, for whatever reason, you are using this library in C++17, you can disable references to `auto_ptr` by defining `DP_CPP17`.
+
 ## Functions
 
 **Shared_Ptr**
