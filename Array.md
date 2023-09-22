@@ -31,6 +31,7 @@ A C++98 version of `std::array`, from the `<array>` header. It follows the same 
 
 ```cpp
 #include "cpp98/array.h"
+#include "cpp98/iterator.h"
 
 void PrintCopySize(dp::array<int,5> arr){  //Copying without array decay
     Print(arr.size());                     //Size available quickly and easily
