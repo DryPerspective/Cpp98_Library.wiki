@@ -5,6 +5,8 @@ Note that for a stateless, non-function deleter, `sizeof(scoped_ptr<T>) == sizeo
 
 This header provides a class `lite_ptr` for the situation where EBO is absent and it is important that the size of a smart pointer matches that of its raw pointer. This is similar to a `scoped_ptr` but only supports non-function, stateless deleters. These deleters should be default-constructible and copyable. Other than that, its interface is identical to that of `scoped_ptr`, save for the fact that `get_deleter` returns an entirely new instance of a deleter rather than the specific instance tied to the pointer.
 
+`scoped_ptr` offers support for `std::auto_ptr`. If for whatever reason you are using this library on C++17 and up, it can be disabled through use of the `DP_CPP17` macro.
+
 ## Functions
 |                                                                                                                                                    |                                                                              |
 |----------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
