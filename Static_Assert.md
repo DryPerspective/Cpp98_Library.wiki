@@ -2,7 +2,7 @@ A C++98 analogue to validate assumptions at compile time. As `static_assert` is 
 
 This header also includes a macro, `STATIC_ASSERT(condition)`; equivalent to creating an instance of `dp::static_assert`. This macro will not be activated if some other header also defines a macro `STATIC_ASSERT`, and can be suppressed entirely by defining `DP_NO_ASSERT_MACRO`.
 
-This header is included in [`ratio.h`]([[ratio]])
+No other headers in the library include this one directly, so the macro will only be present if the code contains an `#include "cpp98/static_assert.h"` and does not suppress it with `DP_NO_ASSERT_MACRO`. Those concerned about possible name pollution due to this file being included internally can rest easy.
 
 ## Sample code
 
