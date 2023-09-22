@@ -27,6 +27,9 @@ The header also includes `dp::weak_ptr` - a smart pointer which points to a reso
 | [get_deleter](https://en.cppreference.com/w/cpp/memory/shared_ptr/get_deleter)                                                                           	| Returns the deleter of the specified type if owned, and NULL otherwise                                                                    	|
 | [operator== <br>operator!= <br>operator< <br>operator<= <br>operator> <br>operator>=](https://en.cppreference.com/w/cpp/memory/shared_ptr/operator_cmp)                      	| Performs comparison of the stored pointers                                                                                                	|
 | [operator<<](https://en.cppreference.com/w/cpp/memory/shared_ptr/operator_ltlt)                                                                          	| Places the value of the stored pointer into the output stream                                                                             	|
+| [owner_less (object)](https://en.cppreference.com/w/cpp/memory/owner_less)                  | Functor for owner-based ordering of shared_ptr and weak_ptr types            |
+| [enable_shared_from_this](https://en.cppreference.com/w/cpp/memory/enable_shared_from_this) | CRTP base object for creating shared pointers which all manage the same instance |
+
 
 **Weak_ptr**
 
