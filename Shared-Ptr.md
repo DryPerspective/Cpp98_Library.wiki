@@ -6,6 +6,8 @@ The header also includes `dp::weak_ptr` - a smart pointer which points to a reso
 
 `dp::shared_ptr` includes a constructor for `dp::auto_ptr`. If, for whatever reason, you are using this library in C++17, you can disable references to `auto_ptr` by defining `DP_CPP17`.
 
+This header is included in [`cpp98/memory.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)
+
 ## Functions
 
 **Shared_Ptr**
