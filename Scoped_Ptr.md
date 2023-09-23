@@ -7,6 +7,8 @@ This header provides a class `lite_ptr` for the situation where EBO is absent an
 
 `scoped_ptr` offers support for `std::auto_ptr`. If for whatever reason you are using this library on C++17 and up, it can be disabled through use of the `DP_CPP17` macro.
 
+This header is included in [`cpp98/memory.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)
+
 ## Functions
 |                                                                                                                                                    |                                                                              |
 |----------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
