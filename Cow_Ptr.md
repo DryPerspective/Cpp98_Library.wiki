@@ -35,7 +35,7 @@ int main(){
     dp::cow_ptr<int> cp = dp::make_cow<int>(500); 
     dp::cow_ptr<int> copy = change_value(cp);
 
-    Print(*cp);    Prints 500 even though the function dereferenced and changed the value
-    Print(*copy);  Prints 5.
+    Print(*cp);    //Prints 500 even though the function dereferenced and changed the value
+    Print(*copy);  //Prints 5.
 }
 ```
