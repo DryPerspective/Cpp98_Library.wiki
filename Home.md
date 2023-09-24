@@ -34,8 +34,8 @@ Separate from the main part of this project is a header which contains string_vi
 The headers included in this library are:
 * **[algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)** - Standard library algorithms added in C++11 and onwards, which would normally live in the `<algorithm>` header.
 * **[array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)** - An analogue of `std::array`, sharing the same functionality and interface. 
-* **[byte](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte)** - A type representing a byte, with no implicit arithmetic conversions.
 * **[bit](https://github.com/DryPerspective/Cpp98_Library/wiki/Bit)** - A recreation of the bitwise functions in `<bit>`.
+* **[byte](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte)** - A type representing a byte, with no implicit arithmetic conversions.
 * **[expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
 * **[iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)** - Contains the contents of the `<iterator>` header which can be reimplemented in C++98, plus some helper types to replace what would typically be covered by `auto`.
 * **[memory](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)** - A recreation of the modern `<memory>` header, for high level memory manipulation.
