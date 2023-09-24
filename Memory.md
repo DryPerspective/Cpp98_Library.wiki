@@ -1,6 +1,6 @@
 A recreation of the standard `<memory>` header, for high-level memory manipulation. While a surprising amount of the modern header relies on variadic templates, some if it can be safely reimplemented into C++98.
 
-Note that this header includes [shared_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr) and [scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr).
+Note that this header includes [shared_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr) and [scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr), and that the `default_delete` functor is available to all smart pointer headers in this library.
 
 As the memory header itself is very comprehensive, these pointers are offered separately from the core functions which were reimplemented, in an attempt to prevent the entire memory header from slowing compile times for users who only really want to use a smart pointer.
 
@@ -12,6 +12,7 @@ As the memory header itself is very comprehensive, these pointers are offered se
 |-------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
 | [shared_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr) | A copyable, reference-counted smart pointer type, with support types included  |
 | [scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr) | A simple, uncopyable, scoped-based smart pointer which models unique ownership |
+| [default_delete](https://en.cppreference.com/w/cpp/memory/default_delete) | A functor which deletes resources using a simple `delete` or `delete[]` operation |
 
 **Functionality:**
 
