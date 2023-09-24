@@ -1,6 +1,6 @@
 `dp::cow_ptr` is a reference counted, copy-on-write smart pointer. Multiple instances of a `cow_ptr` may all point to the same object, and the stored object will not be changed by another pointer to the same resource - if any pointer to a resource attempts to change the value of the managed object, a copy is made and the changes are applied to the copy only. This means that any given `cow_ptr` will maintain the same value of its underlying resource unless the user modifies that pointer specifically.
 
-`cow_ptr` does not support custom deleters or allocators, as due to the nature of the pointer causing implicit copies and allocations/deallocations, the overlap between stateful deleters/allocators and the likely use-cases is minimal. Note that like shared_ptr, the internal reference counts are not atomic and care should be taken when using them in a concurrent environment.
+`cow_ptr` supports custom deleters and custom allocators, and has an interface very similar to that of `dp::shared_ptr`. While stateful deleters and allocators will work, use of stateless is recommended; as due to the implicit copies being made throught the CoW mechanism (as well as the possibility of early deletions and deallocations in the event of a failure), stateful deleters and allocators may not behave with the expected behaviour.
 
 This pointer is not included in [`cpp98/memory`](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory) as the standard library `<memory>` header does not provide a corresponding standard copy-on-write pointer. 
 
