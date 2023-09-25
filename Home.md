@@ -43,8 +43,6 @@ The headers included in this library are:
 * **[numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)** - A light implementation of *some* of the functions added to the `<numeric>` header from C++11 and up. Does not include algorithms added for parallelisation purposes as C++98 has no standard concurrency primitives.
 * **[optional](https://github.com/DryPerspective/Cpp98_Library/wiki/Optional)** - An analogue of `std::optional`.
 * **[ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)** - A recreation of the standard `<ratio>` header, for compile time rational arithmetic.
-* **rc_base** - A general-purpose base class for creating reference counted, COW classes. Intended for use in rc_ptr as well as other classes which seek to add ref-counting, COW behaviour.
-* **rc_ptr** - A reference-counted copy-on-write smart pointer. 
 * **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **[shared_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr)** - A reference counted, copyable smart pointer which automatically cleans up its resource when the last instance is destroyed.
 * **[static_assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)** - A basic but effective replacement for the `static_assert` keyword.
