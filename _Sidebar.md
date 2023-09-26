@@ -20,5 +20,6 @@
     * [Utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)
 * [Borland String Handling](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-String-Handling)
 * [Compatibility with future standards](https://github.com/DryPerspective/Cpp98_Library/wiki#compatibility-with-future-c-standards)
+* [Compatibility with Borland](https://github.com/DryPerspective/Cpp98_Library/wiki#compatibility-with-borland)
 * [Notes on the interface](https://github.com/DryPerspective/Cpp98_Library/wiki#notes-on-the-interface)
 * [FAQ](https://github.com/DryPerspective/Cpp98_Library/wiki#faq)
