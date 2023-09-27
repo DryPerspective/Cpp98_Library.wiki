@@ -4,7 +4,7 @@ The two view classes have identical interfaces to the string_view class template
 
 It is worth noting that in many imeplementations, these string types are reference-counted, CoW types; and that the rest of the C++Builder ecosystem may not be equipped to handle views without converting them back to their string types first. Care should be taken when using these to ensure that their use does not lead to more allocation than it avoids.
 
-This header will cause a preprocessor error if included while `__BORLANDC__` is not defined, and should be the only platform-specific code in this project, with the exception of some switches in [`cpp98/type_traits.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits) to selectively disable certain traits which the Borland compiler cannot process.
+This header will cause a preprocessor error if included while `__BORLANDC__` is not defined.
 
 ## Contents
 
