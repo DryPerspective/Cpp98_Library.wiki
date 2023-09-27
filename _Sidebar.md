@@ -8,6 +8,7 @@
     * [Expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)
     * [Iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)
     * [Memory](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)
+    * [New](https://github.com/DryPerspective/Cpp98_Library/wiki/New)
     * [Numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)
     * [Optional](https://github.com/DryPerspective/Cpp98_Library/wiki/Optional)
     * [Ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)
