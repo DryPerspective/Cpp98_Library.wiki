@@ -40,6 +40,7 @@ The headers included in this library are:
 * **[expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
 * **[iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)** - Contains the contents of the `<iterator>` header which can be reimplemented in C++98, plus some helper types to replace what would typically be covered by `auto`.
 * **[memory](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)** - A recreation of the modern `<memory>` header, for high level memory manipulation.
+* **[new](https://github.com/DryPerspective/Cpp98_Library/wiki/New)** - A lightweight `<new>` header which contains `get_new_handler()`.
 * **[numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)** - A light implementation of *some* of the functions added to the `<numeric>` header from C++11 and up. Does not include algorithms added for parallelisation purposes as C++98 has no standard concurrency primitives.
 * **[optional](https://github.com/DryPerspective/Cpp98_Library/wiki/Optional)** - An analogue of `std::optional`.
 * **[ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)** - A recreation of the standard `<ratio>` header, for compile time rational arithmetic.
