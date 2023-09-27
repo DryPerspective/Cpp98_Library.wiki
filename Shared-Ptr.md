@@ -1,6 +1,6 @@
 Like the standard `std::shared_ptr`, a `dp::shared_ptr` is a reference-counted smart pointer class. The pointers can be copied and duplicated as many times as the user wishes, and the underlying resource will be automatically cleaned up then the last shared_ptr which points to it is destroyed. As is true for all reference counting pointers, there is a little cost to pay for such bookkeeping, but this has been minimised and is outweighed by leak safety. Shared_ptr supports custom deleters and custom allocators.
 
-`dp::shared_ptr` should behave exactly like its standard library counterpart; except that the internal reference counting is not done atomically. This is because C++98 does not feature any concurrency or atomicity primitives. Take care when using this class across threads to avoid race conditions and data races.
+`dp::shared_ptr` should behave exactly like its standard library counterpart; except that the internal reference counting is not done atomically. This is because C++98 does not feature any concurrency or atomicity primitives. Take care when using this class across threads to avoid race conditions and data races. `dp::shared_ptr`, like its standard counterpart, supports custom deleters and allocators with the same interface. It is unspecified how many times a deleter will be copied in the construction and processing of this class.
 
 The header also includes `dp::weak_ptr` - a smart pointer which points to a resource managed by a shared_ptr but which does not own that resource. Good for breaking dependency cycles.
 
