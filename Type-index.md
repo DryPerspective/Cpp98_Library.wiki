@@ -27,7 +27,7 @@ int main(){
     types.insert(typeid(char));
     types.insert(typeid(int));  //Duplicate will be detected here and only one typeid(int) index will remain in the set
 
-    typedef typename dp::const_iterator_type<std::set<dp::type_index> >::type Iter;
+    typedef dp::const_iterator_type<std::set<dp::type_index> >::type Iter;
     for(Iter it = dp::begin(types); it != dp::end(types); ++it){
         std::cout << it->name() << ' ';
     }
