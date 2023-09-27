@@ -18,6 +18,7 @@
     * [Type index](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-index)
     * [Type Traits](https://github.com/DryPerspective/Cpp98_Library/wiki/Type-Traits)
     * [Utility](https://github.com/DryPerspective/Cpp98_Library/wiki/Utility)
+* [Preprocessor Macros](https://github.com/DryPerspective/Cpp98_Library/wiki/Preprocessor-macros)
 * [Borland String Handling](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-String-Handling)
 * [Compatibility with future standards](https://github.com/DryPerspective/Cpp98_Library/wiki#compatibility-with-future-c-standards)
 * [Compatibility with Borland](https://github.com/DryPerspective/Cpp98_Library/wiki#compatibility-with-borland)
