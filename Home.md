@@ -53,6 +53,8 @@ The headers included in this library are:
 
 While the interface of these headers and tool should match their standard library counterparts closely, individual pages are available to summarise the core features
 
+This library also makes some slight use of macros due to conformance issues from some of the target compilers. These macros are documented [here](https://github.com/DryPerspective/Cpp98_Library/wiki/Preprocessor-macros).
+
 There is also a page on [Borland string handling](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-String-Handling).
 
 ## Compatibility with future C++ standards
