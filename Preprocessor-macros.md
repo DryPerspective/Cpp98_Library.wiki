@@ -8,6 +8,8 @@ A handful of macros are used in this project to selectively enable and disable c
 
 * `DP_NO_INCLUDE_BYTE` - Suppresses inclusion of the [`byte`](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte) header from within a certain testing header. This is to allow the library to be tested on systems where the assertion that `sizeof(dp::byte) == 1` does not hold. Note that `byte` is not included in any other headers so this is not needed in normal code.
 
+* `DP_BORLAND_USE_STD_EXCEPTIONS` - Used to suppress exceptions inheriting from the C++Builder `Exception` class base on Borland compilers.
+
 
 
 ## Automatically Defined Macros
@@ -17,4 +19,6 @@ A handful of macros are used in this project to selectively enable and disable c
 * `DP_CPPXX_OR_HIGHER` - Used internally to selectively disable certain features which were removed in a particular C++ standard. Defined automatically when the user defines `DP_CPPXX` as a mechanism to allow inclusive changes (e.g. defining `DP_CPP17` also disables features removed in C++11 and C++14)
 
 * `STATIC_ASSERT` - Defined automatically when including the [`static_assert`](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert) header, unless it is suppressed be there already being a `STATIC_ASSERT` macro defined, or the user defining `DP_NO_ASSERT_MACRO`.
+
+* `DP_BORLAND_EXCEPTIONS` - Defined automatically if `DP_BORLAND` is defined and the user does not suppress the definition with `DP_BORLAND_USE_STD_EXCEPTIONS`. Used internally to make this library's exception types inherit from Borland's `Exception` type.
 
