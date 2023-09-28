@@ -8,7 +8,6 @@ A handful of macros are used in this project to selectively enable and disable c
 
 * `DP_NO_INCLUDE_BYTE` - Suppresses inclusion of the [`byte`](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte) header from within a certain testing header. This is to allow the library to be tested on systems where the assertion that `sizeof(dp::byte) == 1` does not hold. Note that `byte` is not included in any other headers so this is not needed in normal code.
 
-* `DP_USE_ALLOCATOR_CONSTRUCTION` - Suppresses definition of `DP_NO_ALLOC_CONSTRUCT`. A temporary measure for testing.
 
 
 ## Automatically Defined Macros
@@ -19,4 +18,3 @@ A handful of macros are used in this project to selectively enable and disable c
 
 * `STATIC_ASSERT` - Defined automatically when including the [`static_assert`](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert) header, unless it is suppressed be there already being a `STATIC_ASSERT` macro defined, or the user defining `DP_NO_ASSERT_MACRO`.
 
-* `DP_NO_ALLOC_CONSTRUCT` - Currently defined as a temporary measure to suppress certain allocator-based code which some of the compilers used in testing have trouble with.
