@@ -46,6 +46,7 @@ The headers included in this library are:
 * **[ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)** - A recreation of the standard `<ratio>` header, for compile time rational arithmetic.
 * **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **[shared_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr)** - A reference counted, copyable smart pointer which automatically cleans up its resource when the last instance is destroyed.
+* **[span](https://github.com/DryPerspective/Cpp98_Library/wiki/Span)** - A non-owning view over contiguous data.
 * **[static_assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)** - A basic but effective replacement for the `static_assert` keyword.
 * **[string](https://github.com/DryPerspective/Cpp98_Library/wiki/String)** - Functions which have been added to the `<string>` header since C++11, including those retroactively added by DR.
 * **[string_view](https://github.com/DryPerspective/Cpp98_Library/wiki/String-View)** - A recreation of C++17's `std::string_view` template. 
