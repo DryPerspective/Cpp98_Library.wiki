@@ -14,6 +14,7 @@
     * [Ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)
     * [Scoped Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)
     * [Shared Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr)
+    * [Span](https://github.com/DryPerspective/Cpp98_Library/wiki/Span)
     * [Static Assert](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert)
     * [String](https://github.com/DryPerspective/Cpp98_Library/wiki/String)
     * [String View](https://github.com/DryPerspective/Cpp98_Library/wiki/String-View)
