@@ -37,16 +37,17 @@ void printSpan(dp::span<int> sp){
     Print('\n');
 }
 
-int main(){
-    int c_arr[10] = {1,2,3,4,5,6,7,8,9,10};
-    printSpan(c_arr);  //Prints 1,2,3,4,5,6,7,8,9,10
+int main() {
+    int c_arr[10] = { 1,2,3,4,5,6,7,8,9,10 };
+    printSpan(c_arr);  //Prints 1 2 3 4 5 6 7 8 9 10
 
-    std::vector<double> vec;
-    for(int i = 0; i < 5; ++i) vec.push_back(i + i/10.0);
-    printSpan(vec);  //Prints 1.1, 2.2, 3.3, 4.4, 5.5
-    
-    dp::span<double> span = vec.subspan(2,3); //Note, no copies made
-    printSpan(span); //Prints 2.2, 3.3, 4.4
+    std::vector<int> vec;
+    for (int i = 0; i < 5; ++i) vec.push_back(i);
+    printSpan(vec);  //Prints 1 2 3 4 5
+
+    dp::span<int> span = dp::span<int>(vec).subspan(2,3); //Note, no copies made
+
+    printSpan(span); //Prints 2 3 4
 }
 ```
    
