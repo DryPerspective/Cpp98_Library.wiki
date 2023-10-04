@@ -6,6 +6,6 @@ The normal rules about compatibility with Borland as laid out [on the wiki's hom
 
 * [`borland/borland_strings.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-String-Handling) - `string_view` versions for Borland string types `UnicodeString` and `AnsiString`, as well as range-access functions for those types.
 
-* [`borland/borland_deleters.h`]() - A small collection of deleters for particular borland types, intended as pre-made solutions to use with smart pointers.
+* [`borland/borland_deleters.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-Deleters) - A small collection of deleters for particular borland types, intended as pre-made solutions to use with smart pointers.
 
-* [`borland/borland_raii.h`]() - A small collection of tools which exploit RAII pattern to automatically perform some tidyup on scope exit.
+* [`borland/borland_raii.h`](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-RAII-Tools) - A small collection of tools which exploit RAII pattern to automatically perform some tidyup on scope exit.
