@@ -1,6 +1,7 @@
 * [Home](https://github.com/DryPerspective/Cpp98_Library/wiki)
 * [Contents](https://github.com/DryPerspective/Cpp98_Library/wiki#Contents)
     * [Algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)
+    * [Any](https://github.com/DryPerspective/Cpp98_Library/wiki/Any)
     * [Array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)
     * [Bit](https://github.com/DryPerspective/Cpp98_Library/wiki/Bit)
     * [Byte](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte)
