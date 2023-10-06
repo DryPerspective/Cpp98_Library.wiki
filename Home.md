@@ -33,6 +33,7 @@ Separate from the main part of this project are some headers made specifically f
 
 The headers included in this library are:
 * **[algorithm](https://github.com/DryPerspective/Cpp98_Library/wiki/Algorithm)** - Standard library algorithms added in C++11 and onwards, which would normally live in the `<algorithm>` header.
+* **[any](https://github.com/DryPerspective/Cpp98_Library/wiki/Any)** - A version of `std::any` - a type-safe container which can store an object of any type.
 * **[array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)** - An analogue of `std::array`, sharing the same functionality and interface. 
 * **[bit](https://github.com/DryPerspective/Cpp98_Library/wiki/Bit)** - A recreation of the bitwise functions in `<bit>`.
 * **[byte](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte)** - A type representing a byte, with no implicit arithmetic conversions.
