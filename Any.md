@@ -1,6 +1,6 @@
 Class `dp::any` provides type-safe storage for an instance of *any* copy-constructible type. An instance of `dp::any` may be constructed with and reassigned a value as many times as needed. Default-constructed instances of `any` are considered empty, and do not contain anything. The value can be retrieved via templated free function `dp::any_cast`. If `dp::any_cast` is called on an empty `any`, or with a type on an `any` which does not contain that type, an exception will be thrown.
 
-`dp::any` uses the small storage optimization - sufficiently small types will be stored on the stack rather than being dynamically allocated.
+`dp::any` uses the small storage optimization - sufficiently small types will be stored on the stack rather than being dynamically allocated. It also avoids RTTI when checking its type, except as a backup (the likely case being a failed `any_cast`) and of course in calls to `type()`
 
 ## List of Features
 
