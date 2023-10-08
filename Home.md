@@ -45,6 +45,7 @@ The headers included in this library are:
 * **[numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)** - A light implementation of *some* of the functions added to the `<numeric>` header from C++11 and up. Does not include algorithms added for parallelisation purposes as C++98 has no standard concurrency primitives.
 * **[optional](https://github.com/DryPerspective/Cpp98_Library/wiki/Optional)** - An analogue of `std::optional`.
 * **[ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)** - A recreation of the standard `<ratio>` header, for compile time rational arithmetic.
+* **[reference_wrapper](https://github.com/DryPerspective/Cpp98_Library/wiki/Reference-Wrapper)** - A trivially copyable wrapper around a reference type.
 * **[scoped_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)** - A unique-owning, scope-local smart pointer. An analogue of `std::unique_ptr`, but of course without move semantics. 
 * **[shared_ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr)** - A reference counted, copyable smart pointer which automatically cleans up its resource when the last instance is destroyed.
 * **[span](https://github.com/DryPerspective/Cpp98_Library/wiki/Span)** - A non-owning view over contiguous data.
