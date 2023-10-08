@@ -13,6 +13,7 @@
     * [Numeric](https://github.com/DryPerspective/Cpp98_Library/wiki/Numeric)
     * [Optional](https://github.com/DryPerspective/Cpp98_Library/wiki/Optional)
     * [Ratio](https://github.com/DryPerspective/Cpp98_Library/wiki/Ratio)
+    * [Reference Wrapper](https://github.com/DryPerspective/Cpp98_Library/wiki/Reference-Wrapper)
     * [Scoped Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Scoped_Ptr)
     * [Shared Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Shared-Ptr)
     * [Span](https://github.com/DryPerspective/Cpp98_Library/wiki/Span)
