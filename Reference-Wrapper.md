@@ -1,6 +1,8 @@
-A reference_wrapper is a trivially copyable wrapper around a reference, allowing references to be passed "by value" and used in containers and other facilities which ordinarily cannot accept references. A reference_wrapper may be implicitly cast back to a reference as needed. Assignment to a reference wrapper rebinds the held reference.
+A reference_wrapper is a trivially copyable wrapper around a reference, allowing references to be passed "by value" and used in containers and other facilities which ordinarily cannot accept references. A reference_wrapper may be cast back to a reference as needed, either implicitly or through its `get()` member function. Assignment to a reference wrapper rebinds the held reference.
 
 A reference_wrapper does not own and will not extend the lifetime of its referred-to object. Undefined behaviour will occur if a reference_wrapper which refers to a destroyed object is accessed. 
+
+Invoking a reference_wrapper through `operator()` is not supported.
 
 ## Features
 
