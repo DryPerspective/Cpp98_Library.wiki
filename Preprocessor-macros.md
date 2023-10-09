@@ -8,7 +8,7 @@ A handful of macros are used in this project to selectively enable and disable c
 
 * `DP_NO_INCLUDE_BYTE` - Suppresses inclusion of the [`byte`](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte) header from within a certain testing header. This is to allow the library to be tested on systems where the assertion that `sizeof(dp::byte) == 1` does not hold. Note that `byte` is not included in any other headers so this is not needed in normal code.
 
-* `DP_BORLAND_USE_STD_EXCEPTIONS` - Used to suppress exceptions inheriting from the C++Builder `Exception` class base on Borland compilers.
+* `DP_BORLAND_USE_BORLAND_EXCEPTIONS` - Used to allow library exceptions to inherit from the C++Builder `Exception` class base on Borland compilers.
 
 
 
