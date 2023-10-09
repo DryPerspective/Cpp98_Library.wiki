@@ -9,7 +9,7 @@ No other headers in the library include this one directly, so the macro will onl
 |                    |                                                                                                             |
 |--------------------|-------------------------------------------------------------------------------------------------------------|
 | static_assert_98   | A struct with a boolean template parameter, which will fail compilation if that parameter evaluates `false` |
-| STATIC_ASSERT(...) | A macro which expands to an instantiation of an unnamed `static_assert_98` struct                           |
+| STATIC_ASSERT(...) | A macro which expands to an unevaluated instantiation of an unnamed `static_assert_98` struct                           |
 
 ## Sample code
 
