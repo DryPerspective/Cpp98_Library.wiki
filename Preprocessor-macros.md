@@ -18,7 +18,7 @@ A handful of macros are used in this project to selectively enable and disable c
 
 * `DP_CPPXX_OR_HIGHER` - Used internally to selectively disable certain features which were removed in a particular C++ standard. Defined automatically when the user defines `DP_CPPXX` as a mechanism to allow inclusive changes (e.g. defining `DP_CPP17` also disables features removed in C++11 and C++14)
 
-* `STATIC_ASSERT` - Defined automatically when including the [`static_assert`](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert) header, unless it is suppressed be there already being a `STATIC_ASSERT` macro defined, or the user defining `DP_NO_ASSERT_MACRO`.
+* `STATIC_ASSERT` - Defined automatically when including the [`static_assert`](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert) header, unless it is suppressed by there already being a `STATIC_ASSERT` macro defined, or the user defining `DP_NO_ASSERT_MACRO`.
 
 * `DP_BORLAND_EXCEPTIONS` - Defined if the user enables Borland exceptions. Used internally to make this library's exception types inherit from Borland's `Exception` type.
 
