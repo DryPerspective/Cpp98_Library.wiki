@@ -20,5 +20,5 @@ A handful of macros are used in this project to selectively enable and disable c
 
 * `STATIC_ASSERT` - Defined automatically when including the [`static_assert`](https://github.com/DryPerspective/Cpp98_Library/wiki/Static_Assert) header, unless it is suppressed be there already being a `STATIC_ASSERT` macro defined, or the user defining `DP_NO_ASSERT_MACRO`.
 
-* `DP_BORLAND_EXCEPTIONS` - Defined automatically if `DP_BORLAND` is defined and the user does not suppress the definition with `DP_BORLAND_USE_STD_EXCEPTIONS`. Used internally to make this library's exception types inherit from Borland's `Exception` type.
+* `DP_BORLAND_EXCEPTIONS` - Defined if the user enables Borland exceptions. Used internally to make this library's exception types inherit from Borland's `Exception` type.
 
