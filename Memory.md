@@ -18,9 +18,9 @@ As the memory header itself is very comprehensive, these pointers are offered se
 
 |                                                                                                                 |                                                                              |
 |-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
-| [pointer_traits](https://en.cppreference.com/w/cpp/memory/pointer_traits)                                       | Provides general information about pointer types                             |
-| [uses_allocator](https://en.cppreference.com/w/cpp/memory/uses_allocator)                                       | Checks if the specified type supports "uses-allocator" construction          |
-| [to_address](https://en.cppreference.com/w/cpp/memory/to_address)                                               | Obtains a raw pointer from an applicable pointer type                        |
+| [pointer_traits†](https://en.cppreference.com/w/cpp/memory/pointer_traits)                                       | Provides general information about pointer types                             |
+| [uses_allocator†](https://en.cppreference.com/w/cpp/memory/uses_allocator)                                       | Checks if the specified type supports "uses-allocator" construction          |
+| [to_address†](https://en.cppreference.com/w/cpp/memory/to_address)                                               | Obtains a raw pointer from an applicable pointer type                        |
 | [addressof](https://en.cppreference.com/w/cpp/memory/addressof)                                                 | Obtains the address of an object, even if `operator&` is overloaded            |
 | [uninitialized_copy_n](https://en.cppreference.com/w/cpp/memory/uninitialized_copy_n)                           | Copies a number of elements into uninitialized memory                        |
 | [uninitialized_default_construct](https://en.cppreference.com/w/cpp/memory/uninitialized_default_construct)     | Default-constructs objects into a region of uninitialised memory, by range   |
