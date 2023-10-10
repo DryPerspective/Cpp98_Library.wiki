@@ -6,7 +6,7 @@ This library was designed to mimic the interface of the standard closely, so for
 
 | This Library                                                                                                                     | Standard Equivalent                                                                  |
 |----------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| `dp::scoped_ptr<T>`                                                                                                              | `std::unique_ptr<T>`                                                                 |
+| `dp::scoped_ptr<T>`<br>`dp::lite_ptr<T>`                                                                                                              | `std::unique_ptr<T>`                                                                 |
 | `#include "cpp98/scoped_ptr.h`                                                                                                   | `#include <memory>`                                                                  |
 | `#include "cpp98/shared_ptr.h`                                                                                                   | `#include <memory>`                                                                  |
 | `#include "cpp98/null_ptr.h"`                                                                                                    | No include needed for `nullptr`.<br>`#include <cstddef>` needed for `std::nullptr_t` |
