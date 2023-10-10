@@ -56,4 +56,4 @@ The features of this library cover a wide range of modern C++ language standards
 
 * `<expected>`
 
-Note that alternatives exist and can be found, or hand-written. For example, `[gsl::span](https://github.com/microsoft/GSL/tree/main)` provides a version of `<span>` which is compatible with earlier language standards (and indeed was what `std::span` was adapted from); and `std::erase` simply formalises the erase-remove idiom which can be easily rewritten as needed.
+Note that alternatives exist and can be found, or hand-written. For example, [`gsl::span`](https://github.com/microsoft/GSL/tree/main) provides a version of `<span>` which is compatible with earlier language standards (and indeed was what `std::span` was adapted from); and `std::erase` simply formalises the erase-remove idiom which can be easily rewritten as needed.
