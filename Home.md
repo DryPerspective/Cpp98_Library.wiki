@@ -23,6 +23,8 @@ std::optional<Data_Type> get_data(){
 }
 ```
 
+I provide [some notes](https://github.com/DryPerspective/Cpp98_Library/wiki/Notes-on-updating) on updating from C++98 to a modern language standard and how best to replace this library with more modern tools.
+
 Note I make no promise of ABI compatibility between my tools here and their standard equivalents.
 
 This is a header-only library. All the code you need is included in the `cpp98` subdirectory of the `include` directory. The `bits` subdirectory is for files which are used in the internal workings of the library. They are not intended to be a part of the public interface, and I do not recommend using them in your projects.
