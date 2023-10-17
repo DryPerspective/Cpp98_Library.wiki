@@ -18,6 +18,7 @@ This library was designed to mimic the interface of the standard closely, so for
 | `#include "cpp98/reference_wrapper.h"`                                                                                           | `#include <functional>`                                                              |
 | `#include "cpp98/byte.h`                                                                                                         | `#include <cstddef>`                                                                 |
 | `dp::iterator_type<T>`<br>`dp::const_iterator_type<T>`<br>`dp::reverse_iterator_type<T>`<br>`dp::const_reverse_iterator_type<T>` | Likely not needed as formally spelled types. Most uses can be replaced by `auto`     |
+| Implicit conversion from `dp::string_view` types to `std::string` types | Must be made into explicit conversions, e.g. `std::string{my_string_view};`     |
 
 Note of course that the [Borland types](https://github.com/DryPerspective/Cpp98_Library/wiki/Borland-Type-Headers) are not standard C++ so will not have standard equivalents. I recommend writing your own versions of these for the updated language standard if needed.
 
