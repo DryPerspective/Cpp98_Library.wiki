@@ -5,7 +5,6 @@
     * [Array](https://github.com/DryPerspective/Cpp98_Library/wiki/Array)
     * [Bit](https://github.com/DryPerspective/Cpp98_Library/wiki/Bit)
     * [Byte](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte)
-    * [Cow Ptr](https://github.com/DryPerspective/Cpp98_Library/wiki/Cow_Ptr)
     * [Expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)
     * [Iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)
     * [Memory](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)
