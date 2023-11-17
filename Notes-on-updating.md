@@ -13,7 +13,7 @@ This library was designed to mimic the interface of the standard closely, so for
 | `dp::null_ptr`<br>`dp::null_ptr_t`                                                                                               | `nullptr`<br>`std::nullptr_t`                                                        |
 | `#include "cpp98/static_assert.h"`                                                                                               | No include needed                                                                    |
 | `dp::static_assert_98<condition>()`<br>`STATIC_ASSERT(condition)`                                                                | `static_assert(condition)`                                                           |
-| `dp::unexpect(...)`                                                                                                              | `std::unexpected(...)`                                                               |
+| `dp::unex(...)`                                                                                                              | `std::unexpected(...)`                                                               |
 | `#include "cpp98/reference_wrapper.h"`                                                                                           | `#include <functional>`                                                              |
 | `#include "cpp98/byte.h`                                                                                                         | `#include <cstddef>`                                                                 |
 | `dp::iterator_type<T>`<br>`dp::const_iterator_type<T>`<br>`dp::reverse_iterator_type<T>`<br>`dp::const_reverse_iterator_type<T>` | Likely not needed as formally spelled types. Most uses can be replaced by `auto`     |
@@ -56,4 +56,4 @@ The features of this library cover a wide range of modern C++ language standards
 
 * `<expected>`
 
-Note that alternatives exist and can be found, or hand-written. For example, [`gsl::span`](https://github.com/microsoft/GSL/tree/main) provides a version of `<span>` which is compatible with earlier language standards (and indeed was what `std::span` was adapted from); and `std::erase` simply formalises the erase-remove idiom which can be easily rewritten as needed.
+Note that alternatives exist and can be found, and the [library addons](https://github.com/DryPerspective/Cpp98_Library_Addons) repo contains some. For example, [`gsl::span`](https://github.com/microsoft/GSL/tree/main) provides a version of `<span>` which is compatible with earlier language standards (and indeed was what `std::span` was adapted from); and `std::erase` simply formalises the erase-remove idiom which can be easily rewritten as needed.
