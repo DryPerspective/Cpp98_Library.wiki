@@ -23,7 +23,7 @@ std::optional<Data_Type> get_data(){
 }
 ```
 
-I provide [some notes](https://github.com/DryPerspective/Cpp98_Library/wiki/Notes-on-updating) on updating from C++98 to a modern language standard and how best to replace this library with more modern tools. As this library was written for an organization to bridge the gap between C++98 and C++17, the C++20 interface from headers and classes which are present in C++17 are excluded by default but can be included by defining `DP_CPP20_INTERFACE`. This was to ease updating away from this library as it prevents use of functions which would not exist in C++17.
+I provide [some notes](https://github.com/DryPerspective/Cpp98_Library/wiki/Notes-on-updating) on updating from C++98 to a modern language standard and how best to replace this library with more modern tools. 
 
 Note I make no promise of ABI compatibility between my tools here and their standard equivalents.
 
