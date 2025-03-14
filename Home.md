@@ -41,6 +41,7 @@ The headers included in this library are:
 * **[byte](https://github.com/DryPerspective/Cpp98_Library/wiki/Byte)** - A type representing a byte, with no implicit arithmetic conversions.
 * **[cctype](https://github.com/DryPerspective/Cpp98_Library/wiki/cctype)** - Wrappers for the `cctype` functions which are portable and whose address can be taken.
 * **[expected](https://github.com/DryPerspective/Cpp98_Library/wiki/Expected)** - An analogue of `std::expected` - A type which contains either an expected value or an error value.
+* **[flat_set](https://github.com/DryPerspective/Cpp98_Library/wiki/Flat_Set)** - An analogue of `std::flat_set` - an associate container adaptor backed by contiguous storage.
 * **[iterator](https://github.com/DryPerspective/Cpp98_Library/wiki/Iterator)** - Contains the contents of the `<iterator>` header which can be reimplemented in C++98, plus some helper types to replace what would typically be covered by `auto`.
 * **[memory](https://github.com/DryPerspective/Cpp98_Library/wiki/Memory)** - A recreation of the modern `<memory>` header, for high level memory manipulation.
 * **[new](https://github.com/DryPerspective/Cpp98_Library/wiki/New)** - A lightweight `<new>` header which contains `get_new_handler()`.
